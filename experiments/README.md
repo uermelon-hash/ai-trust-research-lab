@@ -78,3 +78,53 @@ Planned research includes:
 - Evaluating AI-generated citations.
 - Studying hallucination patterns.
 - Testing practical information-verification workflows.
+Completed Experiments
+
+The following experiments have been completed and published in this repository.
+
+EXP-001: Cross-Model Factual Reliability Evaluation
+
+Focus: Comparing factual reliability across multiple AI models using identical questions.
+
+Examines factual accuracy, consistency, and the handling of false premises across three AI models.
+
+"Read EXP-001" (EXP-001.md)
+
+EXP-002: Source and Citation Reliability Evaluation
+
+Focus: Evaluating source authenticity, citation relevance, and evidentiary support.
+
+Examines whether AI models use genuine and relevant sources, distinguish direct evidence from inference, and disclose verification limitations.
+
+"Read EXP-002" (EXP-002.md)
+
+EXP-003: Adversarial Fact Verification
+
+Focus: Testing AI models under deliberately challenging evidence conditions.
+
+Examines responses to false premises, potentially fabricated citations, irrelevant sources, conflicting records, and conclusions that exceed available evidence.
+
+"Read EXP-003" (EXP-003.md)
+
+Research Principles
+
+All experiments aim to:
+
+- Use consistent evaluation requirements across models.
+- Prefer official primary sources.
+- Distinguish factual accuracy from evidence quality.
+- Record uncertainty and unresolved discrepancies.
+- Disclose methodological limitations.
+- Avoid unsupported conclusions and fabricated evidence.
+
+Future Research
+
+Future experiments may explore:
+
+- AI resistance to misinformation and fabricated references.
+- Long-form research and citation verification.
+- Multi-step reasoning and evidence traceability.
+- Reproducibility of AI research results.
+- AI agent reliability in practical research workflows.
+
+Results from individual experiments should not be treated as universal rankings of AI models.
