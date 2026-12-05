@@ -39,23 +39,44 @@ AI Trust & Research Lab is an independent research and learning project that exp
 - **Honesty:** Never fabricate data, results, or contributions.
 - **Continuous Improvement:** Update conclusions when new evidence emerges.
 
-## Planned Project Structure
+## Repository Structure
 
-The following structure represents planned development, not files that already exist.
+The repository currently contains the following research documentation and experiments:
 
-```text
 ai-trust-research-lab/
 ├── README.md
 ├── docs/
 │   ├── research-methodology.md
-│   ├── source-verification.md
-│   └── ai-reliability.md
-├── experiments/
-│   └── README.md
-├── tutorials/
-│   └── README.md
-└── CONTRIBUTING.md
-```
+│   └── source-verification.md
+└── experiments/
+    ├── README.md
+    ├── EXP-001.md
+    ├── EXP-002.md
+    └── EXP-003.md
+
+This structure reflects the current documented research materials. Additional tools, tutorials, and contribution guidelines may be added as the project develops.
+
+Current Status
+
+AI Trust & Research Lab is an independently developed early-stage research project.
+
+Completed Work
+
+- Established research methodology and source-verification documentation.
+- Published EXP-001: Cross-Model Factual Reliability Evaluation.
+- Published EXP-002: Source and Citation Reliability Evaluation.
+- Published EXP-003: Adversarial Fact Verification.
+- Created an experiment index to organize published studies.
+
+Current Priorities
+
+1. Review and improve the reproducibility of existing experiments.
+2. Strengthen source verification and citation traceability.
+3. Expand evaluations to additional research domains.
+4. Investigate AI agent reliability and multi-step task execution.
+5. Improve documentation and encourage meaningful collaboration.
+
+The published experiments are preliminary studies. Their findings are limited by sample size, subject coverage, and testing conditions. They should not be interpreted as universal rankings of AI models.
 
 ## Current Status
 
